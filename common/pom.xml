@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    
+    <!-- 1. Define o pai -->
+    <parent>
+          <groupId>com.chat4all</groupId>
+          <artifactId>chat4all-parent</artifactId>
+          <version>1.0-SNAPSHOT</version>
+    </parent>
+
+    <!-- 2. Define este módulo -->
+    <artifactId>common</artifactId>
+    <!-- Não precisa de <groupId> ou <version>, pois herda do pai -->
+
+    <!-- 3. Removemos as <properties> de Java 1.7. Elas são herdadas do pai (Java 21) -->
+
+    <!-- 4. Adiciona as dependências específicas do 'common' -->
+    <dependencies>
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <!-- Versão é gerenciada pelo pai -->
+        </dependency>
+        <dependency>
+            <groupId>com.fasterxml.jackson.core</groupId>
+            <artifactId>jackson-databind</artifactId>
+            <!-- Versão é gerenciada pelo Spring Boot (via pai) -->
+        </dependency>
+
+        <!-- Teste (JUnit 5) -->
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter</artifactId>
+            <!-- Versão e escopo são gerenciados pelo pai -->
+        </dependency>
+    </dependencies>
+
+</project>
