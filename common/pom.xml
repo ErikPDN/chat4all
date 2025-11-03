@@ -30,12 +30,19 @@
             <!-- Versão é gerenciada pelo Spring Boot (via pai) -->
         </dependency>
 
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-data-mongodb</artifactId>
+        </dependency>
+
+
         <!-- Teste (JUnit 5) -->
         <dependency>
             <groupId>org.junit.jupiter</groupId>
             <artifactId>junit-jupiter</artifactId>
             <!-- Versão e escopo são gerenciados pelo pai -->
         </dependency>
+
     </dependencies>
 
 </project>
