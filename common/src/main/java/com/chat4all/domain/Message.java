@@ -37,6 +37,8 @@ public class Message {
 
   private Instant createdAt;
 
+  private Instant updatedAt;
+
   private Map<String, DeliverStatus> deliveryStatus; // pelo destinatário
 
 }
