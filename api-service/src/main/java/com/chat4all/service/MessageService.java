@@ -30,17 +30,19 @@ public class MessageService {
   private final KafkaTemplate<String, MessageEvent> kafkaTemplate;
 
   /**
-   * API Service: Apenas VALIDA e PUBLICA no Kafka
-   * Worker Service: Persiste no banco e roteia
+   * Responsabilidade da API Service (Fluxo de Escrita):
+   * 1. Converter o Request (DTO) para a entidade de Domínio (Message)
+   * 2. "Envelopar" a Message em um MessageEvent
+   * 3. Publicar o evento no Kafka (fire-and-forget)
+   * 4. Retornar (O Controller deve retornar 202 Accepted)
+   *
+   * A API NUNCA escreve no banco de dados no fluxo de envio de mensagens.
    */
   public String sendMessage(SendMessageRequest request) {
     // Gerar messageId se não fornecido
     String messageId = request.getMessageId() != null
         ? request.getMessageId()
         : UUID.randomUUID().toString();
-
-    // Validar conversa existe
-    // TODO: validar que from está na conversa, etc.
 
     // Criar entidade Message em memoria (NÃO persiste ainda)
     // O status SENT significa "Enviado para o sistema/Kafka

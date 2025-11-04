@@ -27,9 +27,9 @@ public class Conversation {
 
   private Map<String, Object> metadata;
 
-  private Instant createAt;
+  private Instant createdAt;
 
-  private Instant updateAt;
+  private Instant updatedAt;
 
   private String lastMessageId;
 
