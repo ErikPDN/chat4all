@@ -1,5 +1,5 @@
 // ConversationPartitioner.java (para preservar ordem por conversa)
-package com.chat4all.api.kafka;
+package com.chat4all.kafka;
 
 import org.apache.kafka.clients.producer.Partitioner;
 import org.apache.kafka.common.Cluster;

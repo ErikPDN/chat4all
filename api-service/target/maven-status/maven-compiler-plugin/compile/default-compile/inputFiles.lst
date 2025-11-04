@@ -1,1 +1,10 @@
-/home/erik/java/projects/chat4all-parent/api-service/src/main/java/com/chat4all/Main.java
+/home/erik/java/projects/chat4all-parent/api-service/src/main/java/com/chat4all/ApiServiceApplication.java
+/home/erik/java/projects/chat4all-parent/api-service/src/main/java/com/chat4all/dto/request/AuthRequest.java
+/home/erik/java/projects/chat4all-parent/api-service/src/main/java/com/chat4all/dto/request/CreateConversationRequest.java
+/home/erik/java/projects/chat4all-parent/api-service/src/main/java/com/chat4all/dto/request/MessagePayloadDto.java
+/home/erik/java/projects/chat4all-parent/api-service/src/main/java/com/chat4all/dto/request/SendMessageRequest.java
+/home/erik/java/projects/chat4all-parent/api-service/src/main/java/com/chat4all/dto/response/AuthResponse.java
+/home/erik/java/projects/chat4all-parent/api-service/src/main/java/com/chat4all/dto/response/ConversationResponse.java
+/home/erik/java/projects/chat4all-parent/api-service/src/main/java/com/chat4all/dto/response/DeliveryStatusDto.java
+/home/erik/java/projects/chat4all-parent/api-service/src/main/java/com/chat4all/dto/response/MessageResponse.java
+/home/erik/java/projects/chat4all-parent/api-service/src/main/java/com/chat4all/dto/response/PayloadDto.java
