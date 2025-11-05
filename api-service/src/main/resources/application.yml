@@ -1,0 +1,15 @@
+server:
+  port: 8080 # Porta da API
+
+spring:
+  application:
+    name: api-service
+
+  # Conexão com o MongoDB (essencial para o ConversationService)
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/chat4all_db
+  
+  # Configuração do Kafka (essencial para o MessageService)
+  kafka:
+    bootstrap-servers: localhost:9092
