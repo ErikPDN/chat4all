@@ -2,8 +2,8 @@ com/chat4all/dto/response/AuthResponse.class
 com/chat4all/dto/request/MessagePayloadDto.class
 com/chat4all/dto/response/DeliveryStatusDto.class
 com/chat4all/dto/request/SendMessageRequest.class
-com/chat4all/ApiServiceApplication.class
 com/chat4all/dto/request/CreateConversationRequest.class
+com/chat4all/ApiServiceApplication.class
 com/chat4all/dto/response/ConversationResponse$ConversationResponseBuilder.class
 com/chat4all/dto/response/MessageResponse$MessageResponseBuilder.class
 com/chat4all/dto/request/AuthRequest.class
