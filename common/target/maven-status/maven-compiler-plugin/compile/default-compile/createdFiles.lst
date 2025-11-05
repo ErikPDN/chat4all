@@ -1,0 +1,17 @@
+com/chat4all/events/EventType.class
+com/chat4all/domain/MessagePayload$MessagePayloadBuilder.class
+com/chat4all/constants/KafkaTopics.class
+com/chat4all/domain/Conversation$ConversationBuilder.class
+com/chat4all/repository/ConversationRepository.class
+com/chat4all/domain/DeliverStatus.class
+com/chat4all/domain/DeliverStatus$DeliverStatusBuilder.class
+com/chat4all/domain/MessageStatus.class
+com/chat4all/events/MessageEvent$MessageEventBuilder.class
+com/chat4all/events/MessageEvent.class
+com/chat4all/domain/MessagePayload.class
+com/chat4all/domain/Message.class
+com/chat4all/Main.class
+com/chat4all/domain/ConversationType.class
+com/chat4all/domain/Message$MessageBuilder.class
+com/chat4all/repository/MessageRepository.class
+com/chat4all/domain/Conversation.class

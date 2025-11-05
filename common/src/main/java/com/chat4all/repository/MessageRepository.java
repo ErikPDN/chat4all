@@ -2,6 +2,7 @@ package com.chat4all.repository;
 
 import java.time.Instant;
 import java.util.List;
+import java.util.Optional;
 
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
@@ -28,4 +29,6 @@ public interface MessageRepository extends MongoRepository<Message, String> {
 
   @Query("{ 'to': ?0, 'status': 'PENDING' }")
   List<Message> findPendingMessagesByRecipient(String recipientId);
+
+  Optional<Message> findByMessageId(String messageId);
 }

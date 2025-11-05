@@ -1,2 +1,12 @@
 /home/erik/java/projects/chat4all-parent/common/src/main/java/com/chat4all/Main.java
+/home/erik/java/projects/chat4all-parent/common/src/main/java/com/chat4all/constants/KafkaTopics.java
+/home/erik/java/projects/chat4all-parent/common/src/main/java/com/chat4all/domain/Conversation.java
+/home/erik/java/projects/chat4all-parent/common/src/main/java/com/chat4all/domain/ConversationType.java
+/home/erik/java/projects/chat4all-parent/common/src/main/java/com/chat4all/domain/DeliverStatus.java
 /home/erik/java/projects/chat4all-parent/common/src/main/java/com/chat4all/domain/Message.java
+/home/erik/java/projects/chat4all-parent/common/src/main/java/com/chat4all/domain/MessagePayload.java
+/home/erik/java/projects/chat4all-parent/common/src/main/java/com/chat4all/domain/MessageStatus.java
+/home/erik/java/projects/chat4all-parent/common/src/main/java/com/chat4all/events/EventType.java
+/home/erik/java/projects/chat4all-parent/common/src/main/java/com/chat4all/events/MessageEvent.java
+/home/erik/java/projects/chat4all-parent/common/src/main/java/com/chat4all/repository/ConversationRepository.java
+/home/erik/java/projects/chat4all-parent/common/src/main/java/com/chat4all/repository/MessageRepository.java
