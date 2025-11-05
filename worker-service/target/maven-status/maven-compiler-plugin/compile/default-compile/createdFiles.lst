@@ -1,1 +1,9 @@
-com/chat4all/Main.class
+com/chat4all/connector/MessageConnector.class
+com/chat4all/connector/impl/InternalConnector.class
+com/chat4all/WorkerServiceApplication.class
+com/chat4all/service/MessagePersistenceService.class
+com/chat4all/listener/MessageEventListener$1.class
+com/chat4all/connector/ConnectorRegistry.class
+com/chat4all/config/WorkerKafkaConfig.class
+com/chat4all/listener/MessageEventListener.class
+com/chat4all/service/MessageRouterService.class

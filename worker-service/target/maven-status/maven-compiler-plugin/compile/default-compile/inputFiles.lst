@@ -1,1 +1,8 @@
-/home/erik/java/projects/chat4all-parent/worker-service/src/main/java/com/chat4all/Main.java
+/home/erik/java/projects/chat4all-parent/worker-service/src/main/java/com/chat4all/WorkerServiceApplication.java
+/home/erik/java/projects/chat4all-parent/worker-service/src/main/java/com/chat4all/config/WorkerKafkaConfig.java
+/home/erik/java/projects/chat4all-parent/worker-service/src/main/java/com/chat4all/connector/ConnectorRegistry.java
+/home/erik/java/projects/chat4all-parent/worker-service/src/main/java/com/chat4all/connector/MessageConnector.java
+/home/erik/java/projects/chat4all-parent/worker-service/src/main/java/com/chat4all/connector/impl/InternalConnector.java
+/home/erik/java/projects/chat4all-parent/worker-service/src/main/java/com/chat4all/listener/MessageEventListener.java
+/home/erik/java/projects/chat4all-parent/worker-service/src/main/java/com/chat4all/service/MessagePersistenceService.java
+/home/erik/java/projects/chat4all-parent/worker-service/src/main/java/com/chat4all/service/MessageRouterService.java

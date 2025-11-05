@@ -1,0 +1,18 @@
+server:
+  port: 8081 # Porta diferente da API (embora este serviço não seja web)
+
+spring:
+  application:
+    name: worker-service
+  
+  # Conexão com o MongoDB (essencial para o MessagePersistenceService)
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/chat4all_db
+
+  # Configuração do Kafka (essencial para o MessageEventListener)
+  kafka:
+    bootstrap-servers: localhost:9092
+    consumer:
+      # Este ID deve ser o mesmo que você usa no @KafkaListener
+      group-id: chat4all-workers
