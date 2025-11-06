@@ -17,7 +17,7 @@ public interface ConversationRepository extends MongoRepository<Conversation, St
   List<Conversation> findByMember(String userId);
 
   // Buscar conversa privada entre dois usuários
-  @Query("{ 'type': 'PRIVATE', 'members': { $all: ?0, $size: 2 } }")
+  @Query("{ 'type': 'PRIVATE', 'members': { '$all': ?0, '$size': 2 } }")
   Optional<Conversation> findPrivateConversation(List<String> members);
 
   Optional<Conversation> findByConversationId(String conversationId);

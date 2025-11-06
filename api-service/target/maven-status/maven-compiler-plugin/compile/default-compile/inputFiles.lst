@@ -1,6 +1,8 @@
 /home/erik/java/projects/chat4all-parent/api-service/src/main/java/com/chat4all/ApiServiceApplication.java
 /home/erik/java/projects/chat4all-parent/api-service/src/main/java/com/chat4all/config/KafkaProducerConfig.java
 /home/erik/java/projects/chat4all-parent/api-service/src/main/java/com/chat4all/controller/AuthController.java
+/home/erik/java/projects/chat4all-parent/api-service/src/main/java/com/chat4all/controller/ConversationController.java
+/home/erik/java/projects/chat4all-parent/api-service/src/main/java/com/chat4all/controller/MessageController.java
 /home/erik/java/projects/chat4all-parent/api-service/src/main/java/com/chat4all/dto/request/AuthRequest.java
 /home/erik/java/projects/chat4all-parent/api-service/src/main/java/com/chat4all/dto/request/CreateConversationRequest.java
 /home/erik/java/projects/chat4all-parent/api-service/src/main/java/com/chat4all/dto/request/MessagePayloadDto.java

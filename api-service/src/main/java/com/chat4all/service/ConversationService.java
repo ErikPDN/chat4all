@@ -44,7 +44,7 @@ public class ConversationService {
         .updatedAt(Instant.now())
         .build();
 
-    return conversation;
+    return this.conversationRepository.save(conversation);
   }
 
   public List<Conversation> getUserConversations(String userId) {

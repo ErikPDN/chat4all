@@ -24,8 +24,11 @@ public class MessagePersistenceService {
   /**
    * Persiste uma nova mensagem no banco de dados.
    * A lógica de idempotência é crítica aqui.
+   * 
+   * @return true se a mensagem foi persistida (nova), false se já existia
+   *         (duplicada)
    */
-  public void persistMessage(Message message) {
+  public boolean persistMessage(Message message) {
     log.info("Processando persistência da mensagem: {}", message.getMessageId());
 
     try {
@@ -33,12 +36,13 @@ public class MessagePersistenceService {
       if (this.messageRepository.existsByMessageId(message.getMessageId())) {
         log.warn("Mensagem {} já processada (idempotência).", message.getMessageId());
         // Confirma o processamento sem fazer nada
-        return;
+        return false;
       }
 
       // 2. Persistir a mensagem no MongoDB
       this.messageRepository.save(message);
       log.info("Mensagem {} persistida no MongoDB.", message.getMessageId());
+      return true;
     } catch (Exception e) {
       log.error("Erro ao persistir mensagem {}: {}", message.getMessageId(), e.getMessage());
       // Lança a exceção para que o Kafka (no listener) tente reentregar

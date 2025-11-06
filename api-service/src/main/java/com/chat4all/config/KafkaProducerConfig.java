@@ -36,8 +36,7 @@ public class KafkaProducerConfig {
     config.put(ProducerConfig.ENABLE_IDEMPOTENCE_CONFIG, true);
 
     // Particionamento por conversation_id
-    config.put(ProducerConfig.PARTITIONER_CLASS_CONFIG,
-        "com.chat4all.api.kafka.ConversationPartitioner");
+    config.put(ProducerConfig.PARTITIONER_CLASS_CONFIG, "com.chat4all.kafka.ConversationPartitioner");
 
     return new DefaultKafkaProducerFactory<>(config);
   }

@@ -1,5 +1,5 @@
 /home/erik/java/projects/chat4all-parent/worker-service/src/main/java/com/chat4all/WorkerServiceApplication.java
-/home/erik/java/projects/chat4all-parent/worker-service/src/main/java/com/chat4all/config/WorkerKafkaConfig.java
+/home/erik/java/projects/chat4all-parent/worker-service/src/main/java/com/chat4all/config/KafkaConsumerConfig.java
 /home/erik/java/projects/chat4all-parent/worker-service/src/main/java/com/chat4all/connector/ConnectorRegistry.java
 /home/erik/java/projects/chat4all-parent/worker-service/src/main/java/com/chat4all/connector/MessageConnector.java
 /home/erik/java/projects/chat4all-parent/worker-service/src/main/java/com/chat4all/connector/impl/InternalConnector.java

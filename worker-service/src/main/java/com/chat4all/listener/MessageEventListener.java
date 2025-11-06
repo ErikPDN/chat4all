@@ -36,10 +36,12 @@ public class MessageEventListener {
       switch (event.getEventType()) {
         case MESSAGE_CREATED:
           // 1. PERSISTIR NO BANCO (responsabilidade do Worker)
-          this.persistenceService.persistMessage(event.getMessage());
+          boolean isNew = this.persistenceService.persistMessage(event.getMessage());
 
-          // 2. ROTEAR para os canais
-          this.messageRouterService.routeMessage(event.getMessage());
+          // 2. ROTEAR para os canais apenas se for nova (evita duplicatas)
+          if (isNew) {
+            this.messageRouterService.routeMessage(event.getMessage());
+          }
           break;
         case MESSAGE_DELIVERED:
           this.persistenceService.updateDeliveryStatus(event);

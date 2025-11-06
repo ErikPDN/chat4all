@@ -16,7 +16,7 @@ import lombok.NoArgsConstructor;
 @Builder
 @NoArgsConstructor
 @AllArgsConstructor
-@Document(collation = "conversations")
+@Document(collection = "conversations")
 public class Conversation {
   @Id
   private String conversationId;
