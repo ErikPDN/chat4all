@@ -1,0 +1,47 @@
+.gitignore Padrão para Projetos Java, Spring Boot e Maven
+
+Artefatos de Build e Logs
+
+Ignora o diretório de build do Maven
+
+(Contém .class, .jar, relatórios de teste, etc.)
+
+target/
+
+Ignora ficheiros de log
+
+*.log
+.log.
+
+Ignora Java heap dumps (ficheiros de erro de memória)
+
+*.hprof
+
+Ficheiros de IDE
+
+IntelliJ IDEA
+
+.idea/
+*.iml
+
+VS Code
+
+.vscode/
+
+Eclipse
+
+.classpath
+.project
+.settings/
+bin/
+
+Ficheiros de Sistema Operativo
+
+macOS
+
+.DS_Store
+
+Windows
+
+Thumbs.db
+desktop.ini
